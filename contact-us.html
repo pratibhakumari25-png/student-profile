@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Contact Us</title>
+
+<style>
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  font-family:Arial, Helvetica, sans-serif;
+}
+
+body{
+  background:rgb(189,223,243);
+}
+
+.navbar{
+  display:flex;
+  justify-content:center;
+  flex-wrap:wrap;
+  background:bisque;
+}
+.navbar a{
+  text-decoration:none;
+  color:black;
+  font-weight:bold;
+  padding:10px 15px;
+}
+
+
+h1{
+  text-align:center;
+  margin:20px 0;
+  color:brown;
+}
+
+
+.main{
+  display:flex;
+  gap:20px;
+  width:90%;
+  max-width:1000px;
+  margin:20px auto;
+}
+
+.container{
+  width:50%;
+  background:white;
+  padding:25px;
+  border-radius:25px;
+}
+
+
+input, textarea, button{
+  width:100%;
+  margin:8px 0;
+  padding:8px;
+}
+button{
+  background:brown;
+  color:white;
+  border:none;
+  cursor:pointer;
+}
+.container h2{
+  margin-top: 20px;
+  margin-bottom:8px;
+}
+
+.container p{
+  margin-bottom: 10px;
+}
+
+
+.footer{
+  background:bisque;
+  text-align:center;
+  padding:15px;
+  margin-top:40px;
+
+  
+}
+
+
+@media(max-width:600px){
+  .main{
+    flex-direction:column;
+  }
+  .container{
+    width:80%;
+  }
+}
+</style>
+</head>
+
+<body>
+
+
+<nav class="navbar">
+  <a href="Home.html">Home</a>
+  <a href="Profile.html">Profile</a>
+  <a href="Courses.html">Courses</a>
+  <a href="Feedback.html">Feedback</a>
+  <a href="Grades Table.html">Grade Table</a>
+  <a href="contact-us.html">Contact Us</a>
+</nav>
+
+<h1>Contact Us</h1>
+
+
+<div class="main">
+
+ 
+  <div class="container">
+    <h2>Address</h2>
+    <p>Begusarai,
+       ,Bihar 
+       India</p>
+
+    <h2>Contact</h2>
+    <p>Phone: xxxxxxxxxx</p>
+    <p>Email: pratibhakumari25@navgurukul.org</p>
+
+    <h2>Location</h2>
+    <p>Bihar, India</p>
+  </div>
+
+ 
+  <div class="container">
+    <h2>Feedback Form</h2>
+    <input type="text" placeholder="Name">
+    <input type="email" placeholder="Email">
+    <textarea placeholder="Message"></textarea>
+    <button>Send</button>
+  </div>
+
+</div>
+
+
+<footer class="footer">
+  © 2026 Pratibha Kumari | Web Developer (Student)
+</footer>
+
+</body>
+</html>
